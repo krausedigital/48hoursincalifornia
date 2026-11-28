@@ -1,9 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
 
-const pageTitle = '48 Hours in Cambria | 48 Hours in California';
+const pageTitle = '48 Hours in Cambria, California | Weekend Getaway Guide';
 const pageDescription =
-  'A practical 48-hour Cambria itinerary with Moonstone Beach, coastal trails, village dining, local wine, where to stay, and options for extending your California getaway.';
+  'Plan a relaxed 48-hour Cambria getaway with Moonstone Beach, coastal trails, village dining, local wine, oceanfront hotels and nearby Hearst Castle.';
 ---
 
 <Base title={pageTitle} description={pageDescription}>
@@ -12,15 +12,13 @@ const pageDescription =
 
     <h1>48 Hours in Cambria</h1>
 
-    <h2>
-      Two days of ocean views, village wandering, coastal trails, local wine,
-      and enough unscheduled time to actually enjoy being away.
-    </h2>
+    <p class="itinerary-subtitle"><strong>Two days of coastal beauty, village discoveries, local wine, and time to enjoy the Pacific.</strong></p>
 
     <img
-      src="/images/Fiscalini_coast,_Cambria.jpg"
-      alt="Rocky Pacific coastline at Fiscalini Ranch Preserve in Cambria, California"
+      src="/images/cambria-coast-hero.webp"
+      alt="Pacific Ocean waves breaking along the rocky Cambria coastline with coastal homes in the distance"
       class="itinerary-hero"
+      fetchpriority="high"
     />
 
     <p>
@@ -35,7 +33,26 @@ const pageDescription =
       designed to help you have a really good two days there.
     </p>
 
-    <h2>At a Glance</h2>
+    <nav aria-label="Plan your Cambria getaway">
+      <p><strong>Plan Your Cambria Getaway</strong></p>
+      <ul>
+        <li><a href="#at-a-glance">At a Glance</a></li>
+        <li><a href="#getting-to-cambria">Getting to Cambria</a></li>
+        <li><a href="#where-to-stay">Where to Stay</a></li>
+        <li><a href="#day-1-discover-cambria">Day 1 — Discover Cambria</a></li>
+        <li><a href="#day-2-trails-cambria-flavors-and-coastal-wine">Day 2 — Trails, Cambria Flavors, and Coastal Wine</a></li>
+        <li><a href="#one-last-morning">One Last Morning</a></li>
+        <li><a href="#beyond-the-coastline">Beyond the Coastline</a></li>
+        <li><a href="#if-you-have-3-more-hours">If You Have 3 More Hours</a></li>
+        <li><a href="#if-you-have-one-more-day">If You Have One More Day</a></li>
+        <li><a href="#best-time-to-visit">Best Time to Visit</a></li>
+        <li><a href="#what-to-budget">What to Budget</a></li>
+        <li><a href="#practical-travel-tips">Practical Travel Tips</a></li>
+        <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="at-a-glance">At a Glance</h2>
 
     <p><strong>Best for:</strong> Couples, relaxed weekends, coastal scenery, food, and wine</p>
     <p><strong>Ideal trip:</strong> 2 nights / 48 hours</p>
@@ -44,7 +61,26 @@ const pageDescription =
     <p><strong>Best pace:</strong> One major outdoor experience, one wine tasting, and plenty of room to wander</p>
     <p><strong>Don't miss:</strong> Moonstone Beach, Fiscalini Ranch Preserve, and a taste of Cambria-grown wine</p>
 
-    <h2>Where to Stay</h2>
+    <h2 id="getting-to-cambria">Getting to Cambria</h2>
+
+    <p>
+      Cambria lies along Highway 1 on California's Central Coast, west of
+      Paso Robles and north of Morro Bay. San Luis Obispo County Regional
+      Airport (SBP) is a convenient regional airport. A rental car is useful
+      for exploring the coast and nearby wine country. Allow extra driving
+      time on winding roads and check
+      <a href="https://quickmap.dot.ca.gov/">Caltrans QuickMap</a>
+      before traveling.
+    </p>
+
+    <h2 id="where-to-stay">Where to Stay</h2>
+
+    <p>
+      <strong>Affiliate disclosure:</strong> This guide contains Expedia
+      affiliate links and a booking widget. If you make a qualifying booking
+      through them, we may earn a commission. Prices, availability and
+      booking terms may change.
+    </p>
 
     <p>
       For this itinerary, staying along Moonstone Beach Drive makes sense.
@@ -114,7 +150,7 @@ const pageDescription =
     <div class="eg-widget" data-widget="search" data-program="us-expedia" data-lobs="stays" data-network="pz" data-camref="1100l6uuC8" data-pubref=""></div>
     <script class="eg-widgets-script" src="https://creator.expediagroup.com/products/widgets/assets/eg-widgets.js"></script>
 
-    <h2>Day 1 — Arrive, Unpack, and Slow Down</h2>
+    <h2 id="day-1-discover-cambria">Day 1 — Discover Cambria</h2>
 
     <p>
       Aim to arrive in Cambria during the early afternoon. Check into your
@@ -122,18 +158,32 @@ const pageDescription =
       start checking attractions off a list.
     </p>
 
+    <h3>Explore East and West Villages</h3>
+
     <p>
       Instead, spend your first few hours getting acquainted with the village.
       Wander Main Street, browse locally owned shops and galleries, stop for
       coffee if something catches your eye, and leave some room for discovery.
     </p>
 
+    <p>
+      Explore the historic East Village and the shops and galleries of West
+      Village. Both reward a leisurely walk.
+    </p>
+
+    <img
+      src="/images/cambria-east-village.webp"
+      alt="Historic storefronts along Burton Drive in Cambria's East Village"
+      loading="lazy"
+      decoding="async"
+    />
+
     <h3>Late Afternoon — Moonstone Beach</h3>
 
     <p>
       As the afternoon begins to wind down, head toward Moonstone Beach. Walk
-      part or all of the coastal boardwalk, stop at the overlooks, and give
-      yourself time to simply watch the Pacific.
+      part or all of the approximately one-mile coastal boardwalk, stop at the
+      overlooks, and give yourself time to simply watch the Pacific.
     </p>
 
     <p>
@@ -154,7 +204,7 @@ const pageDescription =
       call it an early evening. Tomorrow is the main Cambria day.
     </p>
 
-    <h2>Day 2 — Trails, Cambria Flavors, and Coastal Wine</h2>
+    <h2 id="day-2-trails-cambria-flavors-and-coastal-wine">Day 2 — Trails, Cambria Flavors, and Coastal Wine</h2>
 
     <h3>Breakfast</h3>
 
@@ -162,7 +212,7 @@ const pageDescription =
       If you're visiting on a weekend, start at The Hidden Kitchen for its
       distinctive blue-corn waffles and casual outdoor setting. Because
       operating days can vary, weekday travelers should check current hours and
-      use a local breakfast alternative when needed.
+      consider Linn's Restaurant for a weekday breakfast instead.
     </p>
 
     <h3>Morning — Fiscalini Ranch Preserve</h3>
@@ -173,8 +223,10 @@ const pageDescription =
     </p>
 
     <img
-      src="/images/cambria-fiscalini-bluffs.jpg"
-      alt="Bluffs and shoreline at Fiscalini Ranch Preserve in Cambria, California"
+      src="/images/cambria-fiscalini-bluffs.webp"
+      alt="Rocky shoreline and coastal walking trails at Fiscalini Ranch Preserve in Cambria"
+      loading="lazy"
+      decoding="async"
     />
 
     <p>
@@ -183,12 +235,21 @@ const pageDescription =
       gives you a reason to stop.
     </p>
 
+    <p>
+      The preserve is free to visit from dawn to dusk. The approximately
+      0.9-mile Bluff Trail offers an accessible coastal route; check the
+      <a href="https://www.fiscaliniranchpreserve.org/explore/trails/">official trail guide</a>
+      for surfaces, routes and current conditions. Stay on designated trails
+      and away from bluff edges.
+    </p>
+
     <h3>Lunch — Linn's</h3>
 
     <p>
-      Return to the village for lunch at Linn's. Cambria and the olallieberry
-      have become closely associated, so this is an especially appropriate
-      place to try a slice of olallieberry pie.
+      Return to the village for lunch at Linn's Restaurant or its casual
+      Easy as Pie Café. Cambria and the olallieberry have become closely
+      associated, so this is an especially appropriate place to try a slice
+      of olallieberry pie.
     </p>
 
     <h3>Afternoon — Cutruzzola Vineyards</h3>
@@ -204,7 +265,9 @@ const pageDescription =
     </p>
 
     <p>
-      Check current tasting-room hours and arrangements before your trip.
+      The tasting room is normally closed Tuesdays. Check current hours
+      and arrangements before your trip, and plan safe transportation if
+      tasting wine.
     </p>
 
     <h3>Take a Break</h3>
@@ -227,8 +290,10 @@ const pageDescription =
     </p>
 
     <img
-      src="/images/cambria-moonstone-beach.jpg"
-      alt="Moonstone Beach along the coast in Cambria, California"
+      src="/images/cambria-moonstone-beach.webp"
+      alt="Pacific Ocean surf washing around rocky outcrops at Moonstone Beach in Cambria"
+      loading="lazy"
+      decoding="async"
     />
 
     <h3>Dinner — Brydge</h3>
@@ -240,10 +305,12 @@ const pageDescription =
     </p>
 
     <p>
-      Afterward, don't schedule anything else.
+      Brydge is normally closed Tuesdays and Wednesdays. Reserve ahead or
+      choose another village restaurant if needed. Afterward, don't schedule
+      anything else.
     </p>
 
-    <h2>Departure Morning — Coffee, One Last Look, and Home</h2>
+    <h2 id="one-last-morning">One Last Morning</h2>
 
     <p>
       There's no need to turn departure morning into another packed itinerary.
@@ -259,7 +326,16 @@ const pageDescription =
       come in.
     </p>
 
-    <h2>If You Have 3 More Hours</h2>
+    <h2 id="beyond-the-coastline">Beyond the Coastline</h2>
+
+    <p>
+      Cambria's independent galleries, small shops and local food are worth
+      exploring in their own right. If the weather turns, trade a coastal
+      walk for a leisurely meal, a gallery visit or time in the village.
+      The itinerary is a framework, not an obligation.
+    </p>
+
+    <h2 id="if-you-have-3-more-hours">If You Have 3 More Hours</h2>
 
     <h3>Visit Hearst Castle</h3>
 
@@ -276,11 +352,14 @@ const pageDescription =
     </p>
 
     <p>
-      Check current tour schedules and make reservations in advance when
-      appropriate.
+      Allow two to three hours at the attraction plus driving time; a
+      three-hour extension may be tight. The Grand Rooms Tour involves
+      stairs, with accessible alternatives available. Check current prices
+      and reserve through the
+      <a href="https://hearstcastle.org/">official Hearst Castle website</a>.
     </p>
 
-    <h2>If You Have One More Day</h2>
+    <h2 id="if-you-have-one-more-day">If You Have One More Day</h2>
 
     <h3>Follow Highway 1 North</h3>
 
@@ -288,6 +367,20 @@ const pageDescription =
       Turn the additional day into a coastal drive. Head north toward San
       Simeon, stop at the Elephant Seal Vista Point, and continue toward Ragged
       Point as time, weather, and road conditions allow.
+    </p>
+
+    <img
+      src="/images/cambria-piedras-blancas-elephant-seals.webp"
+      alt="Elephant seals resting on the beach at Piedras Blancas near San Simeon"
+      loading="lazy"
+      decoding="async"
+    />
+
+    <p>
+      The elephant seal viewing area offers free parking and admission, with
+      accessible viewing areas. Keep your distance from wildlife and consult
+      <a href="https://elephantseal.org/">Friends of the Elephant Seal</a>
+      for seasonal information.
     </p>
 
     <p>
@@ -304,7 +397,74 @@ const pageDescription =
       when planning your trip.
     </p>
 
-    <h2>Before You Go</h2>
+    <h2 id="best-time-to-visit">Best Time to Visit</h2>
+
+    <p>
+      Spring and early autumn are especially appealing for coastal walks.
+      Summer can bring marine fog and busier weekends; winter offers quieter
+      stays but greater chances of rain and road disruptions. Bring layers
+      in every season.
+    </p>
+
+    <h2 id="what-to-budget">What to Budget</h2>
+
+    <p>
+      Illustrative estimates in US dollars for two adults staying two nights,
+      not live booking prices.
+    </p>
+
+    <div style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Expense</th>
+            <th scope="col">Value</th>
+            <th scope="col">Comfortable</th>
+            <th scope="col">Special occasion</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Accommodation</th>
+            <td>$300</td>
+            <td>$550</td>
+            <td>$1,000</td>
+          </tr>
+          <tr>
+            <th scope="row">Dining</th>
+            <td>$190</td>
+            <td>$300</td>
+            <td>$500</td>
+          </tr>
+          <tr>
+            <th scope="row">Activities</th>
+            <td>$30</td>
+            <td>$70</td>
+            <td>$130</td>
+          </tr>
+          <tr>
+            <th scope="row">Local transportation</th>
+            <td>$20</td>
+            <td>$30</td>
+            <td>$50</td>
+          </tr>
+          <tr>
+            <th scope="row">Total</th>
+            <td><strong>$540</strong></td>
+            <td><strong>$950</strong></td>
+            <td><strong>$1,680</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      Excludes taxes, gratuities, applicable fees, rental cars and
+      transportation to and from Cambria. Actual costs depend on dates
+      and choices.
+    </p>
+
+    <h2 id="practical-travel-tips">Practical Travel Tips</h2>
 
     <p>
       Check restaurant and tasting-room hours shortly before traveling,
@@ -334,34 +494,99 @@ const pageDescription =
       </strong>
     </p>
 
-    <h2>Related Getaways</h2>
+    <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
 
-   <p>
-  Continue exploring the Central Coast with
-  <a href="/itineraries/paso-robles/">48 Hours in Paso Robles</a>.
-  Cambria also connects naturally with nearby getaways to
-  <a href="/itineraries/morro-bay/">Morro Bay</a> and
-  <a href="/itineraries/san-luis-obispo/">San Luis Obispo</a>.
-</p>
-
-    <h2>Photo Credits</h2>
+    <h3>Is two days enough for Cambria?</h3>
 
     <p>
-      <strong>Fiscalini coast, Cambria — hero:</strong> Peter D. Tillman,
-      via Wikimedia Commons/Flickr, licensed under CC BY-SA 2.0.
-      Image cropped for display.
+      Yes. Two nights allow time for the village, Moonstone Beach, Fiscalini
+      Ranch Preserve and a relaxed meal or wine tasting. Add another day for
+      a longer coastal excursion.
     </p>
 
-    <p>
-      <strong>Fiscalini Ranch Preserve, Cambria:</strong> Peter D. Tillman,
-      via Wikimedia Commons, licensed under CC BY-SA 3.0.
-      Image cropped for display.
-    </p>
+    <h3>Do I need a car?</h3>
 
     <p>
-      <strong>Moonstone Beach, Cambria:</strong> Stilfehler,
-      via Wikimedia Commons, licensed under CC BY-SA 4.0.
-      Image cropped for display.
+      Walking is enjoyable within the village and along the coast, but a
+      car is useful for traveling between them and visiting nearby attractions.
     </p>
+
+    <h3>Can I visit Cambria without drinking wine?</h3>
+
+    <p>
+      Absolutely. Coastal walks, galleries, local dining and wildlife viewing
+      can easily fill a weekend.
+    </p>
+
+    <h3>Can I visit Hearst Castle during this getaway?</h3>
+
+    <p>
+      Yes, but reserve sufficient time for the tour, shuttle and travel.
+      An additional half-day is preferable to rushing.
+    </p>
+
+    <h2 id="related-getaways">Related Getaways</h2>
+
+    <p>
+      Continue exploring the Central Coast with
+      <a href="/itineraries/paso-robles/">48 Hours in Paso Robles</a>.
+      Cambria also connects naturally with nearby getaways to
+      <a href="/itineraries/morro-bay/">Morro Bay</a> and
+      <a href="/itineraries/san-luis-obispo/">San Luis Obispo</a>.
+    </p>
+
+    <h2 id="about-this-guide">About This Guide</h2>
+
+    <p>
+      Editorially updated November 2026 by 48 Hours in California.
+      This itinerary is independently developed to help travelers discover
+      more and rush less. Check official visitor information at
+      <a href="https://visitcambriaca.com/">Visit Cambria</a>
+      and confirm operating hours before traveling.
+    </p>
+
+    <h2 id="photo-credits">Photo Credits</h2>
+
+    <ul>
+      <li>
+        <a href="https://commons.wikimedia.org/wiki/File:Fiscalini_coast,_Cambria.jpg">Fiscalini coast, Cambria</a>
+        — Peter D. Tillman, via Wikimedia Commons.
+        <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.
+        Resized and converted to WebP; framing may be cropped.
+        Adapted image retains the stated license.
+      </li>
+
+      <li>
+        <a href="https://commons.wikimedia.org/wiki/File:BurtonDrive_CambriaCA.jpg">Burton Drive, East Village</a>
+        — San Luis Obispo County Visitors &amp; Conventions Bureau,
+        via Wikimedia Commons. Public domain.
+        Resized and converted to WebP; framing may be cropped.
+      </li>
+
+      <li>
+        <a href="https://commons.wikimedia.org/wiki/File:Bluffs_and_shoreline.JPG">Bluffs and shoreline</a>
+        — Peter D. Tillman, via Wikimedia Commons.
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
+        Resized and converted to WebP; framing may be cropped.
+        Adapted image retains the stated license.
+      </li>
+
+      <li>
+        <a href="https://commons.wikimedia.org/wiki/File:Cambria,_CA_20.jpg">Cambria, CA 20</a>
+        — Stilfehler, via Wikimedia Commons.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+        Resized and converted to WebP; framing may be cropped.
+        Adapted image retains the stated license.
+      </li>
+
+      <li>
+        <a href="https://commons.wikimedia.org/wiki/File:Elephant_Seals_in_California_-_Sarah_Stierch.jpg">Elephant Seals in California</a>
+        — Sarah Stierch, via Wikimedia Commons.
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        Resized and converted to WebP; framing may be cropped.
+        Adapted image retains the stated license.
+      </li>
+    </ul>
+
   </article>
 </Base>
