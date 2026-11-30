@@ -1,131 +1,169 @@
+
 ---
 import Base from '../../../layouts/Base.astro';
+
+const pageTitle =
+  '48 Hours in Carmel-by-the-Sea: A Two-Day California Getaway';
+
+const pageDescription =
+  'Plan a relaxed two-day Carmel-by-the-Sea getaway with storybook cottages, hidden courtyards, art galleries, Carmel Beach, historic attractions, hotels and practical travel tips.';
 ---
 
-<Base
-  title="48 Hours in Carmel-by-the-Sea | 48 Hours in California"
-  description="A relaxed 48-hour Carmel-by-the-Sea itinerary with storybook streets, hidden courtyards, California art, Carmel Beach, and time to wander."
->
+<Base title={pageTitle} description={pageDescription}>
   <article>
+
+    <p>48-Hour California Getaway</p>
+
     <h1>48 Hours in Carmel-by-the-Sea</h1>
-<figure>
-  <img
-    src="/images/carmel-beach-hero.jpg"
-    alt="Carmel Beach and the Pacific coastline in Carmel-by-the-Sea"
-  />
-</figure>
+
+    <h2>
+      Two days of storybook cottages, hidden courtyards,
+      California art and time beside the Pacific.
+    </h2>
+
+    <img
+      src="/images/carmel-beach-hero.webp"
+      alt="Rocky shoreline and Pacific waters at Carmel Beach beneath a cloudy sky."
+      class="hero-image"
+      width="1200"
+      height="675"
+      fetchpriority="high"
+    />
 
     <p>
-      <strong>
-        Two days of storybook streets, hidden courtyards, California art,
-        white-sand beach—and enough time to wander without turning Carmel
-        into a checklist.
-      </strong>
-    </p>
-
-    <p>Carmel-by-the-Sea isn't a place that rewards efficiency.</p>
-
-    <p>That's part of its appeal.</p>
-
-    <p>
-      The village is small enough to walk, but interesting enough that
-      walking directly from Point A to Point B almost misses the point.
-    </p>
-
-    <p>A narrow passageway disappears between buildings.</p>
-
-    <p>A courtyard opens behind a storefront.</p>
-
-    <p>
-      A cottage looks as though someone illustrated it for a children's book.
-    </p>
-
-    <p>A gallery window makes you stop.</p>
-
-    <p>
-      And if you keep following Ocean Avenue downhill, eventually the
-      buildings disappear and the Pacific takes over.
+      Carmel-by-the-Sea isn't a place that rewards efficiency.
+      Its charm lies in the discoveries made between destinations:
+      a narrow passageway leading into a hidden courtyard,
+      an unexpectedly beautiful cottage, a small gallery or
+      a glimpse of the Pacific at the end of a village street.
     </p>
 
     <p>
-      Carmel has been attracting artists, writers, architects, and travelers
-      for generations, and that history still influences how the village
-      feels.
+      Carmel developed a distinctive identity through its
+      community of artists, writers and independent thinkers.
+      Its architecture, galleries and intimate village atmosphere
+      continue to reflect that heritage.
     </p>
 
     <p>
-      There are destinations that ask us to drive farther, see more, and keep
-      moving.
-    </p>
-
-    <p>Carmel asks something different.</p>
-
-    <p><strong>Carmel asks us to wander.</strong></p>
-
-    <h2>At a Glance</h2>
-
-    <p>
-      <strong>Best for:</strong> Couples, friends, art lovers, architecture
-      enthusiasts, food travelers, walkers, wine lovers, and anyone who enjoys
-      discovering small details rather than racing between major attractions.
-    </p>
-
-    <p><strong>The pace:</strong> Slow and highly walkable.</p>
-
-    <p><strong>Stay:</strong> Two nights.</p>
-
-    <p>
-      <strong>Don't miss:</strong> Carmel's courtyards and passageways, its
-      architecture and galleries, Carmel Beach, sunset, and enough unscheduled
-      time to get slightly lost.
+      Ocean Avenue leads toward one of California's most
+      recognizable beaches, but the village itself deserves
+      just as much attention as the coastline.
     </p>
 
     <p>
-      <strong>Good to know:</strong> Carmel-by-the-Sea is compact. If you stay
-      in or near the village, much of this getaway can happen without your car.
-    </p>
-
-    <h2>Where to Stay</h2>
-
-    <p>For this trip, <strong>stay in the village if you can</strong>.</p>
-
-    <p>
-      Carmel has inns, small hotels, historic properties, and more luxurious
-      accommodations scattered throughout and around the village.
+      Our two-day itinerary combines architecture, art,
+      history, good food and coastal scenery without turning
+      Carmel into a checklist.
     </p>
 
     <p>
-      But we're less concerned with a particular hotel than with what happens
-      when you step outside.
+      <strong>Carmel asks us to wander.</strong>
     </p>
 
-    <p>Can you walk to Ocean Avenue?</p>
+    <nav aria-label="Carmel itinerary contents">
+      <h2>Plan Your Carmel Getaway</h2>
+      <ul>
+        <li><a href="#at-a-glance">At a Glance</a></li>
+        <li><a href="#getting-there">Getting to Carmel</a></li>
+        <li><a href="#where-to-stay">Where to Stay</a></li>
+        <li><a href="#day-one">Day 1 — Discover the Village</a></li>
+        <li><a href="#day-two">Day 2 — Discover Another Side of Carmel</a></li>
+        <li><a href="#departure">One Last Morning</a></li>
+        <li><a href="#beyond-ocean-avenue">Beyond Ocean Avenue</a></li>
+        <li><a href="#extra-hours">If You Have 3 More Hours</a></li>
+        <li><a href="#extra-day">If You Have One More Day</a></li>
+        <li><a href="#best-time">Best Time to Visit</a></li>
+        <li><a href="#budget">What to Budget</a></li>
+        <li><a href="#travel-tips">Practical Travel Tips</a></li>
+        <li><a href="#faq">Frequently Asked Questions</a></li>
+      </ul>
+    </nav>
 
-    <p>Can you walk to dinner?</p>
+    <h2 id="at-a-glance">At a Glance</h2>
+
+    <ul>
+      <li><strong>Best for:</strong> Couples, art lovers, architecture enthusiasts, food travelers and coastal walkers.</li>
+      <li><strong>Recommended stay:</strong> Two nights.</li>
+      <li><strong>Best home base:</strong> Carmel village, within walking distance of Ocean Avenue.</li>
+      <li><strong>Getting around:</strong> Mostly on foot, with occasional short drives.</li>
+      <li><strong>Reserve ahead:</strong> Accommodation, popular restaurants and Tor House tours if desired.</li>
+      <li><strong>Our approach:</strong> Explore slowly, leaving room for unexpected discoveries.</li>
+    </ul>
+
+    <h2 id="getting-there">Getting to Carmel-by-the-Sea</h2>
 
     <p>
-      Can you wander through town in the evening without retrieving the car?
+      Carmel-by-the-Sea lies on the Monterey Peninsula,
+      a short drive south of Monterey. It makes an excellent
+      standalone weekend destination or a natural part of
+      a longer California coastal journey.
     </p>
 
-    <p>Can you walk down to the beach?</p>
-
-    <p>If so, you've improved the entire weekend.</p>
-
     <p>
-      This is one destination where paying somewhat more for location can
-      change the experience.
+      Monterey Regional Airport is the closest airport.
+      San Jose and San Francisco international airports
+      provide additional options for visitors traveling
+      from outside California or overseas.
     </p>
 
-    <p>Park the car.</p>
-
-    <p>Check in.</p>
-
-    <p>Then start walking.</p>
+    <p>
+      From San Francisco, allow approximately two to three
+      hours by car, depending on traffic and your route.
+      Visitors arriving from Southern California should
+      check current Highway 1 conditions before planning
+      a coastal approach through Big Sur.
+    </p>
 
     <p>
-      <strong>Cypress Inn</strong> is a longtime Carmel property in the heart of
-      the village, making it particularly convenient for travelers who want to
-      walk to restaurants, galleries, shops, and Ocean Avenue.
+      Once you reach Carmel, leave the car at your hotel
+      whenever practical. The village is compact, although
+      some streets are steep and the walk back from the
+      beach is uphill.
+    </p>
+
+    <p>
+      Consult the
+      <a
+        href="https://ci.carmel.ca.us/post/parking"
+        target="_blank"
+        rel="noopener"
+      >
+        City of Carmel-by-the-Sea parking information
+      </a>
+      for current parking locations and restrictions.
+    </p>
+
+    <h2 id="where-to-stay">Where to Stay in Carmel</h2>
+
+    <p>
+      Accommodation is an important part of the Carmel
+      experience. Historic inns, intimate hotels and
+      properties surrounded by gardens contribute to
+      the village's distinctive atmosphere.
+    </p>
+
+    <p>
+      For a two-night getaway, we recommend staying
+      within walking distance of the village center
+      whenever your budget allows.
+    </p>
+
+    <p>
+      <small>
+        <strong>Affiliate disclosure:</strong> This guide contains
+        Expedia affiliate links. If you make a qualifying booking
+        through one of these links, we may earn a commission.
+        Our recommendations are independently selected.
+      </small>
+    </p>
+
+    <h3>Cypress Inn</h3>
+
+    <p>
+      A historic village hotel with an intimate atmosphere
+      and convenient access to restaurants, galleries
+      and Carmel's distinctive courtyards.
     </p>
 
     <p>
@@ -138,10 +176,12 @@ import Base from '../../../layouts/Base.astro';
       </a>
     </p>
 
+    <h3>La Playa Hotel</h3>
+
     <p>
-      <strong>La Playa Hotel</strong> offers a village location with the added
-      advantage of being close to Carmel Beach, making it a strong choice for
-      travelers who want both the town and the Pacific within easy walking distance.
+      A particularly appealing choice for travelers who
+      appreciate historic architecture, gardens and
+      convenient access to Carmel Beach.
     </p>
 
     <p>
@@ -154,10 +194,12 @@ import Base from '../../../layouts/Base.astro';
       </a>
     </p>
 
+    <h3>L'Auberge Carmel</h3>
+
     <p>
-      <strong>L'Auberge Carmel</strong> is an intimate luxury option in the
-      village, well positioned for walking to dinner, exploring Carmel's streets,
-      and leaving the car parked for much of the weekend.
+      An intimate luxury hotel well suited to a romantic
+      getaway or special occasion, with a central village
+      location and an emphasis on fine dining and hospitality.
     </p>
 
     <p>
@@ -170,647 +212,771 @@ import Base from '../../../layouts/Base.astro';
       </a>
     </p>
 
-    <h3>Check Carmel-by-the-Sea Hotel Availability</h3>
+    <h3>Check Carmel Hotel Availability</h3>
 
     <p>
-      Compare current lodging options and availability for your travel dates.
+      Compare additional accommodation options, current
+      rates and availability for your travel dates.
     </p>
 
-     <div class="eg-widget" data-widget="search" data-program="us-expedia" data-lobs="stays" data-network="pz" data-camref="1100l6uuC8" data-pubref=""></div>
-    <script class="eg-widgets-script" src="https://creator.expediagroup.com/products/widgets/assets/eg-widgets.js"></script>  
+    <div
+      class="eg-widget"
+      data-widget="search"
+      data-program="us-expedia"
+      data-lobs="stays"
+      data-network="pz"
+      data-camref="1100l6uuC8"
+      data-pubref=""
+    ></div>
 
-    <h2>Day 1 — Get Lost in the Village</h2>
+    <script
+      class="eg-widgets-script"
+      src="https://creator.expediagroup.com/products/widgets/assets/eg-widgets.js"
+    ></script>
 
-    <p>Begin around <strong>Ocean Avenue</strong>, Carmel's principal street.</p>
+    <h2 id="day-one">Day 1 — Discover the Village</h2>
 
-    <p>But don't remain on it.</p>
-
-    <p>Look for the smaller streets.</p>
-
-    <p>Turn into passageways.</p>
-
-    <p>Walk through courtyards.</p>
+    <h3>Early Afternoon — Hidden Courtyards and Passageways</h3>
 
     <p>
-      Carmel's compact village contains numerous hidden courtyards and passages
-      tucked between shops, restaurants, galleries, and buildings.
+      Begin around Ocean Avenue, but resist the temptation
+      to follow the main street directly to the beach.
+      Carmel's smaller streets and passageways often
+      provide its most memorable discoveries.
     </p>
-
-    <p>Some are obvious.</p>
-
-    <p>Others aren't.</p>
-
-    <p>That's the fun.</p>
 
     <p>
-      We're not going to give you a checklist requiring you to locate every
-      one.
+      Explore the courtyards and passageways around
+      the Pine Inn, Golden Bough and Seven Arts areas.
+      Look for small gardens, independent shops and
+      architectural details that are easily overlooked.
     </p>
-
-    <p>Find a few.</p>
-
-    <p>Then find one we didn't tell you about.</p>
-
-    <h3>Look at the Buildings</h3>
-<figure>
-  <img
-    src="/images/carmel-hansel-cottage.jpg"
-    alt="Hansel Cottage, one of Carmel-by-the-Sea's storybook-style cottages"
-  />
-</figure>
-
-    <p>Carmel's architecture deserves attention.</p>
 
     <p>
-      In the 1920s, designer and builder <strong>Hugh Comstock</strong> helped
-      create some of the whimsical cottages that contributed to Carmel's
-      storybook appearance.
+      There is no prescribed route. Follow whatever
+      catches your attention while respecting private
+      property and residential areas.
     </p>
 
-    <p>But don't turn the morning into an architectural inventory.</p>
+    <h3>Discover Carmel's Storybook Architecture</h3>
 
-    <p>Look at doors.</p>
-
-    <p>Windows.</p>
-
-    <p>Rooflines.</p>
-
-    <p>Gardens.</p>
-
-    <p>Small buildings tucked behind larger ones.</p>
-
-    <p>Carmel works at a scale that encourages noticing details.</p>
-
-    <p>That's one reason walking matters.</p>
-
-    <h3>Late Morning — Galleries and the Art Story</h3>
+    <img
+      src="/images/carmel-hansel-cottage.webp"
+      alt="Historic storybook-style Hansel Cottage in Carmel-by-the-Sea."
+      width="1200"
+      height="800"
+      loading="lazy"
+      decoding="async"
+    />
 
     <p>
-      Artists and writers were important to Carmel's early development, and
-      the village's artistic identity remains visible in its galleries today.
+      During the 1920s, builder Hugh Comstock helped
+      establish the storybook architectural style
+      now closely associated with Carmel.
     </p>
-
-    <p>Choose the ones that interest you.</p>
-
-    <p>Don't feel obligated to visit every gallery you pass.</p>
 
     <p>
-      And don't assume that enjoying an art gallery requires buying something.
+      His cottages, including Hansel Cottage, feature
+      distinctive rooflines and imaginative details
+      that contribute to the village's unusual character.
     </p>
-
-    <p>Go inside.</p>
-
-    <p>Look.</p>
-
-    <p>Ask questions if something catches your attention.</p>
-
-    <p>Then continue walking.</p>
 
     <p>
-      Art belongs naturally in Carmel because the landscape surrounding the
-      village helped attract artists here in the first place.
+      Many historic cottages are private residences.
+      Appreciate them from public streets and sidewalks
+      rather than entering gardens or private pathways.
     </p>
 
-    <p>Later today, we'll see that landscape ourselves.</p>
-
-    <h3>Lunch — When You're Ready</h3>
-
-    <p>Have lunch in the village.</p>
-
-    <p>This is one day when we're deliberately not telling you exactly when.</p>
-
-    <p>Maybe you've spent more time in the galleries than expected.</p>
-
-    <p>Maybe you've discovered a courtyard where you want to sit.</p>
+    <h3>Lunch — Stay in the Village</h3>
 
     <p>
-      Maybe you found a bakery or café thirty minutes ago and you're no longer
-      hungry.
+      Carmel Belle is one option for a relaxed lunch.
+      Alternatively, choose one of the village's
+      independent cafes or restaurants as you explore.
     </p>
 
-    <p>Good.</p>
+    <p>
+      A leisurely meal is part of the experience here.
+      There is no need to hurry toward the next attraction.
+    </p>
 
-    <p>Let Carmel interfere with our schedule.</p>
+    <h3>Afternoon — California Art and Village Galleries</h3>
 
-    <h3>Afternoon — Keep Wandering</h3>
+    <p>
+      Carmel's artistic heritage remains visible in its
+      galleries and cultural institutions. The Carmel
+      Art Association offers a useful introduction to
+      the community's continuing connection with art.
+    </p>
 
-    <p>After lunch, continue exploring.</p>
+    <p>
+      Spend time in a few galleries rather than trying
+      to visit every one. Allow your own interests
+      to determine where you stop.
+    </p>
 
-    <p>Look into shops.</p>
-
-    <p>Find another passageway.</p>
-
-    <p>Have coffee.</p>
-
-    <p>Return somewhere that interested you earlier.</p>
-
-    <p>Or sit.</p>
-
-    <p>There's no major attraction waiting for us at 2:30.</p>
-
-    <p>Eventually, however, start heading downhill.</p>
-
-    <p>Ocean Avenue will tell you where you're going.</p>
-
-    <p>The Pacific is waiting at the bottom.</p>
+    <p>
+      Consult the
+      <a
+        href="https://carmelart.org/"
+        target="_blank"
+        rel="noopener"
+      >
+        Carmel Art Association
+      </a>
+      for current exhibitions and visitor information.
+    </p>
 
     <h3>Late Afternoon — Carmel Beach</h3>
 
-    <p>Walk onto <strong>Carmel Beach</strong>.</p>
-
     <p>
-      The broad white-sand beach and Monterey cypress-lined coastline create
-      one of Carmel's defining landscapes.
+      Follow Ocean Avenue toward Carmel Beach, where
+      white sand, Monterey cypress trees and views
+      across the Pacific provide a striking contrast
+      to the intimate village streets.
     </p>
 
     <p>
-      Don't simply walk onto the sand, take a photograph, and leave.
-    </p>
-
-    <p>Walk the beach.</p>
-
-    <p>Look north.</p>
-
-    <p>Look south toward Point Lobos.</p>
-
-    <p>
-      If you still want to walk, follow part of <strong>Scenic Road</strong>
-      above the shoreline.
-    </p>
-
-    <p>Then find somewhere to stop.</p>
-
-    <p>
-      We've spent much of the day looking at the human creativity Carmel
-      inspired.
+      Walk along the beach or follow part of the
+      Scenic Pathway above the shoreline. Choose
+      whichever suits the weather, your energy
+      and the amount of time available.
     </p>
 
     <p>
-      Now look at one of the reasons people were inspired in the first place.
+      If conditions are favorable, remain for sunset.
+      Remember that the walk back toward the village
+      involves an uphill climb.
     </p>
-
-    <h3>Sunset — Stay</h3>
-
-    <p>If conditions cooperate, stay for sunset.</p>
-
-    <p>This is our appointment.</p>
-
-    <p>Everything else can wait.</p>
-
-    <p>Watch the light move across the water.</p>
-
-    <p>Watch the beach change.</p>
-
-    <p>Then walk back uphill toward the village.</p>
-
-    <p>Yes, uphill.</p>
-
-    <p>Carmel makes you earn dinner.</p>
 
     <h3>Evening — Dinner in the Village</h3>
 
     <p>
-      Choose somewhere that appeals to you and make a reservation ahead of
-      time if it's particularly important.
-    </p>
-
-    <p>Then walk there.</p>
-
-    <p>
-      That's one of the great pleasures of staying in Carmel itself.
-    </p>
-
-    <p>No navigating.</p>
-
-    <p>No searching for another parking space.</p>
-    <p>
-      You might visit <strong>Carmel Mission</strong>, whose history reaches
-      back to California's Spanish mission period.
-    </p>
-
-    <figure>
-      <img
-        src="/images/carmel-mission.jpg"
-        alt="Carmel Mission in Carmel-by-the-Sea"
-      />
-    </figure>
-
-    <p>
-      Architecture and literary travelers may instead be interested in
-      <strong>Tor House</strong>, associated with poet Robinson Jeffers.
+      La Bicyclette is one option for a relaxed,
+      European-inspired dining experience. Carmel's
+      village center offers numerous alternatives
+      for different tastes and budgets.
     </p>
 
     <p>
-      This is a 48-hour getaway, not a qualifying examination on Carmel
-      history.
+      Reserve ahead if you have a particular restaurant
+      in mind, then enjoy an unhurried walk back
+      to your accommodation.
+    </p>
+
+    <h2 id="day-two">Day 2 — Discover Another Side of Carmel</h2>
+
+    <h3>Morning — Breakfast in the Village</h3>
+
+    <p>
+      Begin with breakfast at a convenient village cafe.
+      Katy's Place and Stationæry are two options
+      worth considering.
     </p>
 
     <p>
-      The objective is simply to understand one more layer of the place you've
-      been walking through.
+      Today we will explore a different aspect of
+      Carmel's identity before returning to the
+      village for a flexible afternoon.
     </p>
 
-    <h3>Late Morning — Return to the Village</h3>
+    <h3>Choose Your Morning Experience</h3>
 
-    <p>Come back to the village.</p>
+    <h3>Option 1 — Carmel Mission</h3>
 
-    <p>Maybe yesterday you noticed somewhere you wanted to revisit.</p>
-
-    <p>Now you have time.</p>
-
-    <p>Have coffee.</p>
-
-    <p>Browse.</p>
-
-    <p>Look at books.</p>
-
-    <p>Visit another gallery if one caught your attention.</p>
-
-    <p>Or find the courtyard you somehow missed yesterday.</p>
-
-    <p>That's another advantage of not filling every hour.</p>
-
-    <h3>Lunch — Stay Local</h3>
-
-    <p>Have lunch in the village.</p>
-
-    <p>Take your time.</p>
+    <img
+      src="/images/carmel-mission.webp"
+      alt="Historic Carmel Mission church and courtyard."
+      width="1200"
+      height="800"
+      loading="lazy"
+      decoding="async"
+    />
 
     <p>
-      Then we're going to do something increasingly important in our 48 Hours
-      in California trips.
-    </p>
-
-    <p>We're going to leave part of the afternoon alone.</p>
-
-    <h3>Afternoon — Carmel Without Instructions</h3>
-
-    <p>You have a few hours.</p>
-
-    <p>We don't need them.</p>
-
-    <p>They're yours.</p>
-
-    <p>Return to Carmel Beach.</p>
-
-    <p>Shop.</p>
-
-    <p>Read.</p>
-
-    <p>Take a nap.</p>
-
-    <p>Walk the residential streets and look at cottages.</p>
-
-    <p>Sit in a courtyard.</p>
-
-    <p>Or repeat something from yesterday.</p>
-
-    <p>
-      Carmel is precisely the sort of destination where doing something twice
-      may be better than doing six things once.
-    </p>
-
-    <h3>Late Afternoon — Return to the Pacific</h3>
-
-    <p>Eventually, go back toward the ocean.</p>
-
-    <p>Maybe walk another section of Scenic Road.</p>
-
-    <p>Maybe return to exactly the same place on Carmel Beach.</p>
-
-    <p>Yesterday's light won't be today's light.</p>
-
-    <p>The ocean won't look exactly the same either.</p>
-
-    <p>And now the village behind you isn't unfamiliar anymore.</p>
-
-    <p>That's what spending two nights somewhere can accomplish.</p>
-
-    <h3>Evening — One Final Village Dinner</h3>
-
-    <p>Tonight, choose the dinner that feels right for the end of the trip.</p>
-
-    <p>It doesn't have to be the most expensive restaurant.</p>
-
-    <p>It doesn't have to be the one with the longest waiting list.</p>
-
-    <p>It just needs to fit your evening.</p>
-
-    <p>Then walk home.</p>
-
-    <p>
-      You've spent most of two days in one of California's best-known coastal
-      communities while barely needing your car.
+      Mission San Carlos Borromeo de Carmelo provides
+      an important connection to California's Spanish
+      colonial history and the lives of Indigenous
+      communities affected by the mission system.
     </p>
 
     <p>
-      Tomorrow morning, have breakfast, take one last walk if you have time,
-      collect your bags, and check out.
-    </p>
-
-    <p>You could head home.</p>
-
-    <p>
-      But if you have another three hours, now we have a reason to retrieve
-      the car.
-    </p>
-
-    <h2>If You Have 3 More Hours</h2>
-
-    <h3>Carmel Valley</h3>
-
-    <p>Drive inland on <strong>Carmel Valley Road</strong>.</p>
-
-    <p>Watch what happens.</p>
-
-    <p>The coastal influence begins fading.</p>
-
-    <p>The landscape opens.</p>
-
-    <p>Temperatures may rise.</p>
-
-    <p>
-      Oaks, ranchland, hills, and vineyards begin replacing Carmel's cottages
-      and cypress-lined shoreline.
+      Established in Monterey in 1770 and relocated
+      to Carmel the following year, the mission
+      became closely associated with Junípero Serra.
     </p>
 
     <p>
-      In a relatively short drive, you've entered an entirely different
-      California experience.
-    </p>
-
-    <p>Eventually you'll reach <strong>Carmel Valley Village</strong>.</p>
-
-    <p>
-      This is our introduction to Carmel Valley—not an attempt to experience
-      the entire valley in three hours.
-    </p>
-
-    <p>Walk around the village.</p>
-
-    <p>Have lunch if the timing works.</p>
-
-    <p>
-      And if wine interests you, choose
-      <strong>one or perhaps two tasting rooms</strong>.
-    </p>
-
-    <p>Not five.</p>
-
-    <p>
-      Carmel Valley's warmer inland climate supports vineyards and grape
-      varieties quite different from what you might expect beside the cooler
-      Monterey Peninsula.
-    </p>
-
-    <p>That contrast is the reason we're here.</p>
-
-    <p>
-      You don't need to become a Carmel Valley wine expert this afternoon.
-    </p>
-
-    <p>Taste something.</p>
-
-    <p>Ask where the grapes were grown.</p>
-
-    <p>Learn something about the valley.</p>
-
-    <p>Then look around.</p>
-
-    <p>
-      <strong>
-        In less than half an hour, the Monterey Peninsula can take you from
-        fog and cypress trees to sunshine and vineyards.
-      </strong>
-    </p>
-
-    <p>That's a remarkable transition.</p>
-
-    <p>Give yourself enough time to notice it.</p>
-
-    <p>And if nobody wants to taste wine, Carmel Valley still works.</p>
-
-    <p>Have lunch.</p>
-
-    <p>Explore.</p>
-
-    <p>Enjoy the inland landscape.</p>
-
-    <p>Wine is part of the valley's story.</p>
-
-    <p>It isn't the only reason to visit.</p>
-
-    <p>Then continue home or return toward the coast.</p>
-
-    <h3>Point Lobos</h3>
-
-    <figure>
-      <img
-        src="/images/carmel-point-lobos.jpg"
-        alt="Rocky coastline at Point Lobos State Natural Reserve"
-      />
-    </figure>
-
-    <p>
-      Give <strong>Point Lobos State Natural Reserve</strong> the time we
-      intentionally didn't take from our core Carmel itinerary.
+      Its historic church, courtyards and museum
+      collections offer a different perspective
+      on the community beyond its familiar
+      cottages and galleries.
     </p>
 
     <p>
-      This is where Carmel begins transitioning toward the much wilder Big Sur
-      coastline.
+      Check opening hours, admission and access
+      arrangements through the
+      <a
+        href="https://carmelmission.org/plan-your-visit/"
+        target="_blank"
+        rel="noopener"
+      >
+        official Carmel Mission website
+      </a>.
     </p>
 
-    <p>Spend several hours rather than thirty minutes.</p>
-
-    <p>Walk the headlands.</p>
-
-    <p>Explore the coves.</p>
-
-    <p>Watch the water.</p>
-
-    <p>Look for wildlife.</p>
-
-    <p>Bring binoculars if you have them.</p>
-
-    <p>Choose trails appropriate to current conditions and your ability.</p>
+    <h3>Option 2 — Tor House and Hawk Tower</h3>
 
     <p>
-      Don't treat Point Lobos as another place where you're trying to
-      accumulate viewpoints.
-    </p>
-
-    <p>Walk.</p>
-
-    <p>Stop.</p>
-
-    <p>Look.</p>
-
-    <p>Listen.</p>
-
-    <p>Then continue.</p>
-
-    <p>
-      Readers arriving from our <strong>48 Hours in Big Sur</strong> guide
-      will recognize why Point Lobos works so well as a bridge between the two
-      destinations.
+      For travelers interested in literature and
+      architecture, Tor House offers another
+      meaningful introduction to Carmel's past.
     </p>
 
     <p>
-      Big Sur's dramatic coastline doesn't suddenly begin at an arbitrary
-      point on Highway 1.
-    </p>
-
-    <p>The landscape changes gradually.</p>
-
-    <p>Point Lobos lets you experience that transition.</p>
-
-    <h2>Before You Go</h2>
-
-    <p>
-      Carmel-by-the-Sea is relatively easy to experience, but a little
-      planning improves the trip.
+      The stone home and tower are associated with
+      poet Robinson Jeffers, whose work frequently
+      reflected the dramatic California coastline
+      and humanity's relationship with nature.
     </p>
 
     <p>
-      Book lodging early if staying within the village is important to you.
+      Access is generally through scheduled guided
+      tours. Check availability and reservation
+      requirements through the
+      <a
+        href="https://www.torhouse.org/tours"
+        target="_blank"
+        rel="noopener"
+      >
+        Tor House Foundation
+      </a>
+      before arranging your morning.
     </p>
 
     <p>
-      Make dinner reservations for restaurants you particularly care about,
-      especially during busy weekends.
+      We recommend choosing either the Mission
+      or Tor House rather than attempting to
+      fit both into a hurried morning.
     </p>
 
-    <p>Then resist the urge to reserve everything else.</p>
-
-    <p>Carmel benefits from unscheduled time.</p>
-
-    <p>Bring comfortable walking shoes.</p>
+    <h3>Lunch — Return to the Village</h3>
 
     <p>
-      The village is compact, but you'll probably cover more ground than
-      expected—and Ocean Avenue reminds everyone that the walk back from the
-      beach goes uphill.
+      Return to central Carmel for lunch and
+      another opportunity to discover a courtyard,
+      cafe or small restaurant that caught your
+      attention yesterday.
     </p>
 
-    <p>Bring a layer for the coast.</p>
+    <h3>Afternoon — Make Carmel Your Own</h3>
 
     <p>
-      Monterey Peninsula weather can change, and Carmel Valley may be
-      considerably warmer than Carmel Beach on the same day.
-    </p>
-
-    <p>
-      If you plan to visit Carmel Mission, Tor House, or another historic
-      property, check current hours, tour requirements, and access before
-      building your morning around it.
+      The remainder of the afternoon is intentionally
+      flexible. Revisit a favorite gallery, explore
+      additional village streets, enjoy a wine tasting
+      or return to the beach.
     </p>
 
     <p>
-      If you're going into Carmel Valley for wine tasting, check individual
-      tasting-room schedules and reservation requirements.
+      Carmel is particularly rewarding when travelers
+      give themselves permission to stop exploring
+      for a while.
     </p>
 
     <p>
-      And if you're extending the trip into Point Lobos, check current reserve
-      hours, parking information, weather, and trail conditions before
-      arriving.
+      Enjoy a coffee, return to your hotel or find
+      somewhere to sit and appreciate the atmosphere.
     </p>
 
-    <p>Most importantly, don't over-organize Carmel.</p>
+    <h3>Evening — A Memorable Final Dinner</h3>
 
     <p>
-      There are destinations where a detailed schedule improves the
-      experience.
+      Consider Casanova for an intimate village
+      dining experience. For a special occasion,
+      Aubergine at L'Auberge Carmel offers a
+      more elaborate fine-dining option.
     </p>
-
-    <p>This isn't one of them.</p>
-
-    <p>Walk down a street because it looks interesting.</p>
 
     <p>
-      Enter a gallery because something in the window caught your attention.
+      Both are reasons to plan ahead if they
+      are important to your getaway. Check
+      current menus, prices and reservations
+      directly with the restaurants.
     </p>
 
-    <p>Follow a passageway because you don't know where it goes.</p>
+    <p>
+      Finish with a short walk through the village.
+      Carmel's quieter evening streets provide
+      a pleasant conclusion to the day.
+    </p>
 
-    <p>Return to the beach because yesterday wasn't enough.</p>
+    <h2 id="departure">One Last Morning</h2>
 
-    <p>And don't worry if you missed a famous courtyard.</p>
+    <p>
+      Before checking out, enjoy coffee and one
+      final village walk. Return to a favorite
+      courtyard or take another look at the Pacific.
+    </p>
 
-    <p>You'll probably find another one while looking for it.</p>
+    <p>
+      There is no need to add another major attraction.
+      Some of the most memorable moments in Carmel
+      happen when nothing has been scheduled.
+    </p>
 
-    <p><strong>Carmel asks us to wander.</strong></p>
+    <h2 id="beyond-ocean-avenue">Beyond Ocean Avenue</h2>
 
-    <p>And remember what these trips are supposed to be:</p>
+    <p>
+      Carmel offers several additional experiences
+      that can be substituted into your itinerary
+      according to your interests.
+    </p>
 
-    <p><strong>48 hours away—not 48 hours of appointments.</strong></p>
+    <ul>
+      <li><strong>Village wine tasting:</strong> Discover California wines without leaving the walkable village center.</li>
+      <li><strong>Carmel River State Beach:</strong> Enjoy a different coastal landscape and opportunities for birdwatching.</li>
+      <li><strong>Sunset Center:</strong> Check the performance calendar for concerts and cultural events.</li>
+      <li><strong>Architectural exploration:</strong> Discover more of Carmel's historic buildings, cottages and courtyards.</li>
+    </ul>
+
+    <p>
+      Choose one additional experience rather than
+      attempting to fit everything into two days.
+    </p>
+
+    <h2 id="extra-hours">If You Have 3 More Hours</h2>
+
+    <h3>Carmel Valley Village</h3>
+
+    <p>
+      A short inland journey introduces a noticeably
+      different landscape. Coastal fog and ocean
+      breezes give way to rolling hills, vineyards
+      and the more sheltered atmosphere of Carmel Valley.
+    </p>
+
+    <p>
+      Carmel Valley Village offers tasting rooms,
+      restaurants and an opportunity to experience
+      another side of Monterey County.
+    </p>
+
+    <p>
+      Wineries and tasting rooms worth considering include:
+    </p>
+
+    <ul>
+      <li>
+        <a href="https://www.ibrandwinery.com/visit" target="_blank" rel="noopener">
+          I. Brand &amp; Family
+        </a>
+      </li>
+      <li>
+        <a href="https://www.bernardus.com/visit/" target="_blank" rel="noopener">
+          Bernardus Winery
+        </a>
+      </li>
+      <li>
+        <a href="https://www.parsonagewine.com/carmel-valley-wine-tasting-room/" target="_blank" rel="noopener">
+          Parsonage Winery
+        </a>
+      </li>
+    </ul>
+
+    <p>
+      With only a few additional hours, choose one
+      tasting room and perhaps a leisurely lunch.
+      Confirm opening hours and tasting arrangements
+      before leaving Carmel.
+    </p>
+
+    <p>
+      Allow time for the return journey and arrange
+      a designated driver or appropriate transportation
+      if you plan to enjoy wine tastings.
+    </p>
+
+    <h2 id="extra-day">If You Have One More Day</h2>
+
+    <h3>Point Lobos State Natural Reserve</h3>
+
+    <img
+      src="/images/carmel-point-lobos.webp"
+      alt="Monterey cypress trees overlooking rocky cliffs and turquoise waters at Point Lobos."
+      width="1200"
+      height="800"
+      loading="lazy"
+      decoding="async"
+    />
+
+    <p>
+      Just south of Carmel, Point Lobos offers
+      one of the Monterey Peninsula's most
+      rewarding natural landscapes.
+    </p>
+
+    <p>
+      Rocky coves, Monterey cypress trees, granite
+      cliffs and marine wildlife create an extraordinary
+      setting for coastal exploration.
+    </p>
+
+    <p>
+      Rather than trying to complete every trail,
+      choose a few areas that match your interests
+      and walking ability.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Area</th>
+          <th scope="col">Why Visit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cypress Grove Trail</td>
+          <td>Monterey cypress trees and dramatic coastal views.</td>
+        </tr>
+        <tr>
+          <td>Sea Lion Point</td>
+          <td>Rocky coastline and possible marine wildlife sightings.</td>
+        </tr>
+        <tr>
+          <td>Whalers Cove</td>
+          <td>Sheltered coastal scenery and maritime history.</td>
+        </tr>
+        <tr>
+          <td>Bird Island Trail</td>
+          <td>Coastal overlooks, coves and opportunities for birdwatching.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Arrive early when possible. Parking capacity
+      is limited, and trail access can change
+      because of weather, maintenance or conservation needs.
+    </p>
+
+    <p>
+      Check current conditions through
+      <a
+        href="https://www.parks.ca.gov/?page_id=571"
+        target="_blank"
+        rel="noopener"
+      >
+        California State Parks
+      </a>
+      and the
+      <a
+        href="https://www.pointlobos.org/"
+        target="_blank"
+        rel="noopener"
+      >
+        Point Lobos Foundation
+      </a>.
+    </p>
+
+    <p>
+      Point Lobos deserves an unhurried visit.
+      Allow the scenery, rather than a schedule,
+      to determine how long you remain.
+    </p>
+
+    <h2 id="best-time">Best Time to Visit Carmel</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Season</th>
+          <th scope="col">What to Expect</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Spring</td>
+          <td>Mild temperatures, attractive gardens and pleasant village walks.</td>
+        </tr>
+        <tr>
+          <td>Summer</td>
+          <td>Popular travel season, coastal fog and potentially higher lodging prices.</td>
+        </tr>
+        <tr>
+          <td>Autumn</td>
+          <td>Often pleasant coastal weather and attractive conditions for outdoor exploration.</td>
+        </tr>
+        <tr>
+          <td>Winter</td>
+          <td>Cooler temperatures, occasional rain and quieter periods outside holiday weekends.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      April through May and September through October
+      are particularly appealing periods to consider.
+      Carmel's coastal climate, however, makes layers
+      useful throughout the year.
+    </p>
+
+    <p>
+      Check the calendar for Monterey Car Week
+      and other major regional events before booking.
+      Accommodation prices and availability can
+      change considerably during these periods.
+    </p>
+
+    <h2 id="budget">What to Budget for 48 Hours in Carmel</h2>
+
+    <p>
+      The following estimates are intended to help
+      two adults plan a two-night getaway. They
+      are illustrative planning figures in US dollars,
+      not current booking quotations.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Expense</th>
+          <th scope="col">Value</th>
+          <th scope="col">Comfortable</th>
+          <th scope="col">Special Occasion</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Accommodation — 2 nights</td>
+          <td>$400</td>
+          <td>$700</td>
+          <td>$1,400</td>
+        </tr>
+        <tr>
+          <td>Meals and refreshments</td>
+          <td>$180</td>
+          <td>$320</td>
+          <td>$600</td>
+        </tr>
+        <tr>
+          <td>Attractions and activities</td>
+          <td>$50</td>
+          <td>$80</td>
+          <td>$160</td>
+        </tr>
+        <tr>
+          <td>Parking and miscellaneous</td>
+          <td>$30</td>
+          <td>$50</td>
+          <td>$80</td>
+        </tr>
+        <tr>
+          <th scope="row">Estimated total</th>
+          <td><strong>$660</strong></td>
+          <td><strong>$1,150</strong></td>
+          <td><strong>$2,240</strong></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Estimates exclude applicable taxes, booking fees,
+      gratuities, flights, rental cars, hired transportation
+      and travel to and from Carmel. Actual costs depend
+      on travel dates, accommodation and dining choices.
+    </p>
+
+    <p>
+      Accommodation is usually the largest expense.
+      Flexible dates and midweek travel may help
+      travelers find more affordable options.
+    </p>
+
+    <h2 id="travel-tips">Practical Travel Tips</h2>
+
+    <ul>
+      <li>Choose centrally located accommodation whenever practical.</li>
+      <li>Confirm hotel parking arrangements before booking.</li>
+      <li>Wear comfortable walking shoes suitable for uneven sidewalks and hills.</li>
+      <li>Remember that the return walk from Carmel Beach is uphill.</li>
+      <li>Bring layers for cool mornings and coastal evenings.</li>
+      <li>Reserve popular restaurants and scheduled tours ahead.</li>
+      <li>Respect private cottages, gardens and residential neighborhoods.</li>
+      <li>Observe beach safety guidance and remain alert to changing ocean conditions.</li>
+      <li>Check Point Lobos access and parking conditions before visiting.</li>
+      <li>Leave time for spontaneous discoveries.</li>
+    </ul>
+
+    <h2 id="faq">Frequently Asked Questions</h2>
+
+    <h3>Is 48 hours enough to visit Carmel-by-the-Sea?</h3>
+
+    <p>
+      Yes. Two nights provide enough time to explore
+      the village, enjoy Carmel Beach, discover its
+      artistic heritage and visit a historic attraction
+      without feeling rushed.
+    </p>
+
+    <h3>Do I need a car in Carmel?</h3>
+
+    <p>
+      Most of the village can be explored on foot.
+      A car is useful for visiting Carmel Mission,
+      Carmel Valley, Point Lobos and other nearby destinations.
+    </p>
+
+    <h3>Where is the best area to stay in Carmel?</h3>
+
+    <p>
+      Accommodation near Ocean Avenue and the village
+      center provides convenient access to restaurants,
+      galleries, shops and the beach.
+    </p>
+
+    <h3>Is Carmel a good destination for couples?</h3>
+
+    <p>
+      Yes. Its intimate hotels, coastal scenery,
+      independent restaurants and attractive village
+      streets make Carmel particularly well suited
+      to a relaxed getaway together.
+    </p>
+
+    <h3>Is Carmel Beach within walking distance of the village?</h3>
+
+    <p>
+      Yes. Ocean Avenue leads directly toward the
+      beach. The return journey is uphill, so allow
+      additional time if walking is difficult.
+    </p>
+
+    <h3>Can I visit Carmel without spending a fortune?</h3>
+
+    <p>
+      Carmel can be expensive, particularly for
+      accommodation. Flexible travel dates, casual
+      dining and free activities such as village
+      walks and beach visits can help manage costs.
+    </p>
+
+    <h3>How much time should I allow for Point Lobos?</h3>
+
+    <p>
+      Allow at least several hours. A half-day
+      or longer provides a more relaxed opportunity
+      to explore several coastal areas.
+    </p>
+
+    <h3>Can I combine Carmel with Monterey and Big Sur?</h3>
+
+    <p>
+      Yes. These destinations complement one another
+      exceptionally well. We recommend allowing
+      additional nights rather than attempting to
+      experience all three in one weekend.
+    </p>
 
     <h2>Related Getaways</h2>
 
+    <ul>
+      <li>
+        <a href="/itineraries/monterey/">48 Hours in Monterey</a>
+        — California history, Cannery Row and marine wildlife.
+      </li>
+      <li>
+        <a href="/itineraries/big-sur/">48 Hours in Big Sur</a>
+        — Dramatic coastline, redwood forests and Highway 1.
+      </li>
+      <li>
+        <a href="/itineraries/cambria/">48 Hours in Cambria</a>
+        — Moonstone Beach, coastal walks and a quieter village atmosphere.
+      </li>
+      <li>
+        <a href="/itineraries/paso-robles/">48 Hours in Paso Robles</a>
+        — Wine country, vineyards and an easygoing downtown.
+      </li>
+    </ul>
+
     <p>
-      Head north with <strong><a href="/itineraries/monterey/">48 Hours in Monterey</a></strong>, where Carmel's
-      intimate village gives way to California history, Cannery Row, a working
-      waterfront, marine life, and Monterey Bay.
+      Carmel's appeal is not measured by the number
+      of attractions visited. It is found in the
+      courtyards, cottages, conversations, meals
+      and moments beside the Pacific that make
+      the experience your own.
     </p>
 
     <p>
-      Travel south with <strong><a href="/itineraries/big-sur/">48 Hours in Big Sur</a></strong>, where the
-      walkable village disappears and Highway 1 carries you between redwoods,
-      mountains, cliffs, and the Pacific.
+      <strong>Discover More. Rush Less.</strong>
+    </p>
+
+    <h2>About This Guide</h2>
+
+    <p>
+      This independently developed itinerary is part
+      of 48 Hours in California, a collection of
+      practical two-day travel guides designed around
+      memorable experiences and a comfortable pace.
     </p>
 
     <p>
-      Continue farther south with <strong><a href="/itineraries/cambria/">48 Hours in Cambria</a></strong>,
-      another small coastal community with a very different personality and a
-      gentler Highway 1 rhythm.
+      <strong>Last editorial update:</strong> November 2026.
+      Opening hours, prices, availability and access
+      arrangements may change. Confirm important details
+      directly with accommodation providers and attractions
+      before traveling.
     </p>
-
-    <p>
-      Wine travelers can follow our brief introduction to
-      <strong>Carmel Valley</strong> inland and eventually connect it with
-      <strong><a href="/itineraries/paso-robles/">48 Hours in Paso Robles</a></strong>, where vineyards become the
-      central landscape rather than a three-hour extension.
-    </p>
-
-    <p>Carmel belongs beautifully among them.</p>
-
-    <p>Monterey tells us about California's relationship with the bay.</p>
-
-    <p>Big Sur overwhelms us with landscape.</p>
-
-    <p>Carmel does something quieter.</p>
-
-    <p>
-      It asks us to walk slowly enough to notice what someone built behind the
-      next wall—
-    </p>
-
-    <p>and then follow the street until we reach the sea.</p>
 
     <h2>Photo Credits</h2>
 
-     <p>
+    <p>
       <strong>Carmel Beach:</strong> Ayesha Nadiadwala,
-      via Wikimedia Commons, licensed under CC BY-SA 4.0. Image cropped for display.
+      <a href="https://commons.wikimedia.org/wiki/File:Beach_by_Carmel_by_the_Sea.jpg">
+        Beach by Carmel by the Sea.jpg
+      </a>,
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+        CC BY-SA 4.0
+      </a>.
+      Resized and converted to WebP.
+      Adapted photograph distributed under the same license.
     </p>
 
     <p>
-      <strong>Hansel Cottage, Carmel-by-the-Sea:</strong> Gregory Ford Henderson
-      (Greghenderson2006), via Wikimedia Commons, licensed under CC BY-SA 4.0.
-      Image cropped for display.
+      <strong>Hansel Cottage:</strong> Greghenderson2006,
+      <a href="https://commons.wikimedia.org/wiki/File:Hansel_cottage.jpg">
+        Hansel cottage.jpg
+      </a>,
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+        CC BY-SA 4.0
+      </a>.
+      Cropped, resized and converted to WebP.
+      Adapted photograph distributed under the same license.
     </p>
 
     <p>
       <strong>Carmel Mission:</strong> Shubert Ciencia,
-      via Wikimedia Commons/Flickr, licensed under CC BY 2.0.
-      Image cropped for display.
+      <a href="https://commons.wikimedia.org/wiki/File:Carmel_Mission_(Carmel-by-the-Sea,_California).jpg">
+        Carmel Mission (Carmel-by-the-Sea, California).jpg
+      </a>,
+      <a href="https://creativecommons.org/licenses/by/2.0/">
+        CC BY 2.0
+      </a>.
+      Cropped, resized and converted to WebP.
     </p>
 
     <p>
-      <strong>Point Lobos State Natural Reserve:</strong> Frank Schulenburg,
-      via Wikimedia Commons, licensed under CC BY-SA 4.0.
-      Image cropped for display.
+      <strong>Point Lobos:</strong> Frank Schulenburg,
+      <a href="https://commons.wikimedia.org/wiki/File:Point_Lobos_State_Reserve_in_February_2017.jpg">
+        Point Lobos State Reserve in February 2017.jpg
+      </a>,
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+        CC BY-SA 4.0
+      </a>.
+      Cropped, resized and converted to WebP.
+      Adapted photograph distributed under the same license.
     </p>
+
   </article>
 </Base>
