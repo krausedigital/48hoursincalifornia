@@ -2,36 +2,97 @@
 interface Props {
   title?: string;
   description?: string;
+  socialImage?: string;
+  socialImageAlt?: string;
 }
 
 const {
   title = '48 Hours in California',
   description = 'Practical 48-hour California travel itineraries and weekend getaway guides.',
+  socialImage = '/images/hero-california-coast-original.webp',
+  socialImageAlt = 'Illustration of the California coastline with rugged cliffs, blue Pacific waters and golden sunset light.',
 } = Astro.props;
+
+const siteName = '48 Hours in California';
+const siteUrl = Astro.site ?? new URL('https://48hoursincalifornia.com');
+const canonicalURL = new URL(Astro.url.pathname, siteUrl);
+const socialImageURL = new URL(socialImage, siteUrl);
+const currentYear = new Date().getFullYear();
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': new URL('/#organization', siteUrl).href,
+      name: siteName,
+      url: siteUrl.href,
+    },
+    {
+      '@type': 'WebSite',
+      '@id': new URL('/#website', siteUrl).href,
+      name: siteName,
+      url: siteUrl.href,
+      description: 'Practical California getaways, planned for real life.',
+      inLanguage: 'en-US',
+      publisher: {
+        '@id': new URL('/#organization', siteUrl).href,
+      },
+    },
+  ],
+};
 ---
 
 <!doctype html>
 <html lang="en">
- <head>
- 
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<meta charset="UTF-8" />
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DHNSFQG8Q9"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-DHNSFQG8Q9');
-</script>
-
-  
-    <meta name="viewport" content="width=device-width" />
-    <meta name="description" content={description} />
-    <link rel="canonical" href={Astro.url} />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL.href} />
+
+    <!-- Open Graph metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL.href} />
+    <meta property="og:image" content={socialImageURL.href} />
+    <meta property="og:image:alt" content={socialImageAlt} />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Social sharing cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImageURL.href} />
+    <meta name="twitter:image:alt" content={socialImageAlt} />
+
+    <!-- Website and publisher structured data -->
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(structuredData)}
+    />
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      is:inline
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-DHNSFQG8Q9"
+    ></script>
+
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+
+      gtag('js', new Date());
+      gtag('config', 'G-DHNSFQG8Q9');
+    </script>
 
     <style is:global>
       :root {
@@ -63,6 +124,11 @@ const {
 
       a {
         color: inherit;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--terracotta);
+        outline-offset: 4px;
       }
 
       .site-header {
@@ -116,18 +182,18 @@ const {
         max-width: 820px;
       }
 
-main article {
-  max-width: 820px;
-  width: 100%;
-}
+      main article {
+        max-width: 820px;
+        width: 100%;
+      }
 
-main article img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-   
-h1,
+      main article img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      h1,
       h2,
       h3 {
         line-height: 1.2;
@@ -160,6 +226,29 @@ h1,
 
       main a {
         color: var(--terracotta-dark);
+        font-weight: 700;
+      }
+
+      /* Article and budget-table readability */
+
+      main article table {
+        width: 100%;
+        max-width: 100%;
+        border-collapse: collapse;
+        margin: 1.5rem 0;
+      }
+
+      main article th,
+      main article td {
+        padding: 12px 14px;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--sand);
+        overflow-wrap: break-word;
+      }
+
+      main article th {
+        background: var(--cream);
         font-weight: 700;
       }
 
@@ -218,6 +307,18 @@ h1,
         main {
           padding-top: 42px;
         }
+
+        main article th,
+        main article td {
+          padding: 10px 8px;
+          font-size: 0.95rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
       }
     </style>
   </head>
@@ -243,6 +344,7 @@ h1,
     <footer class="site-footer">
       <div class="footer-inner">
         <p class="footer-brand">48 Hours in California</p>
+
         <p class="footer-tagline">
           Practical California getaways, planned for real life.
         </p>
@@ -255,7 +357,7 @@ h1,
         </nav>
 
         <p class="copyright">
-          © 2026 48 Hours in California
+          © {currentYear} 48 Hours in California
         </p>
       </div>
     </footer>
